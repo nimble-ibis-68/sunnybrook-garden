@@ -1,6 +1,8 @@
 # Sunnybrook Garden
 
-[![make.fun bounty](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/nimble-ibis-68/sunnybrook-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/nimble-ibis-68/sunnybrook-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200
 
 A complete gardening game built for the [make.fun best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200): plant seeds in 18 beds, keep the soil moist with the watering can in hand, harvest ripe crops, sell them from the harvest basket, and beat the 600-coin goal before the 28-day year ends.
 
